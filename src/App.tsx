@@ -7,6 +7,7 @@ import './DisplayComponents/AreaGoToPlane';
 import BeachArea from './BeachArea.png';
 import LinkButtons from './LinkButton'
 //import { Link } from '@mui/material';
+import ProfilePic from './profilepic.jpg'
 
 function App() {
 
@@ -28,7 +29,7 @@ function App() {
     <div style={{position:'absolute', left:'50px', top:'100px'
      }}><LinkButtons></LinkButtons></div> 
     <div
-      style={{position:'absolute', right:'50px', top:'20px'}}
+      style={{position:'absolute', right:'100px', top:'20px'}}
     ><h1>Edward Welch</h1></div>
     <div
       style={{position:'absolute', left:'200px', top:'200px'}}
@@ -37,7 +38,12 @@ function App() {
     <div
       style={{position:'absolute', left:'260px', top:'300px'}}
     ><img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Flag_of_Kyrgyzstan.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" height="50%" width="50%"></img></div>
+
+    <div
+      style={{position:'absolute', right:'0px', top:'100px'}}
+    ><img src={ProfilePic} height="50%" width="50%"></img></div>
     </div>
+    
   )
 }
 
