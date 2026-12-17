@@ -1,18 +1,43 @@
 //import { useState } from 'react'
-import {Box} from '@mui/system';
+//import {Box} from '@mui/system';
 import AboutMeBoard from './AboutMeBoard/AboutMeBoard';
 import './App.css';
 import './DisplayComponents/AreaGoToPlane';
-import AreaGotToPlane from './DisplayComponents/AreaGoToPlane';
+//import AreaGotToPlane from './DisplayComponents/AreaGoToPlane';
+import BeachArea from './BeachArea.png';
+import LinkButtons from './LinkButton'
+//import { Link } from '@mui/material';
 
 function App() {
 
+
+
   return (
-    <>
-    <Box><img src="https://th.bing.com/th/id/OIP.MweDRQpl1L1gGUpX-sZQKwHaE8?w=261&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" width="100%" height="40%"></img></Box>
-    <AboutMeBoard></AboutMeBoard>
-    <AreaGotToPlane planeContents="this is the left plane"></AreaGotToPlane>
-    </>
+    <div
+      style={{
+        backgroundImage: `url(${BeachArea})`,
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        height: '100vh',
+        width: '100%',
+      }}
+    >
+     <div style={{position:'absolute', left:'50px', top:'20px'
+     }}><AboutMeBoard></AboutMeBoard></div> 
+    
+    <div style={{position:'absolute', left:'50px', top:'100px'
+     }}><LinkButtons></LinkButtons></div> 
+    <div
+      style={{position:'absolute', right:'50px', top:'20px'}}
+    ><h1>Edward Welch</h1></div>
+    <div
+      style={{position:'absolute', left:'200px', top:'200px'}}
+    ><h1>One fun fact about me is that I used to live in Kyrgyzstan</h1></div>
+
+    <div
+      style={{position:'absolute', left:'260px', top:'300px'}}
+    ><img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Flag_of_Kyrgyzstan.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" height="50%" width="50%"></img></div>
+    </div>
   )
 }
 

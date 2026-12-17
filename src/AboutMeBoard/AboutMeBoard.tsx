@@ -7,7 +7,7 @@ function AboutMeBoard() {
 
   return (
     <>
-    <InfoCard cardContents="yo what's up?"></InfoCard>
+    <InfoCard cardContents="Here is some cool stuff of mine!"></InfoCard>
     </>
   )
 }

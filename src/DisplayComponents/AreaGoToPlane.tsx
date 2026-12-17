@@ -9,10 +9,13 @@ interface GoToPlane {
 
 
 
+
+
 function AreaGotToPlane({planeContents}: GoToPlane) {
   return (
     <>
-    <Box>
+    <Box
+    sx={{position: 'absolute', left:'500px', top:'500px'}}>
       {planeContents}
     </Box>
     </>

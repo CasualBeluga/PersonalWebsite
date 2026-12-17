@@ -1,5 +1,5 @@
 //import { useState } from 'react'
-//import { Box} from '@mui/system';
+import { Box} from '@mui/system';
 import './AboutMeBoard.css'
 
 interface InfoCardProps {
@@ -11,9 +11,9 @@ interface InfoCardProps {
 
 function InfoCard({cardContents}: InfoCardProps) {
   return (
-    <>
+    <Box>
     <h1>{cardContents}</h1>
-    </>
+    </Box>
   );
 }
 
