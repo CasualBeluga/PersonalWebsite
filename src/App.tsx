@@ -37,11 +37,11 @@ function App() {
 
     <div
       style={{position:'absolute', left:'260px', top:'300px'}}
-    ><img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Flag_of_Kyrgyzstan.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" height="50%" width="50%"></img></div>
+    ><img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Flag_of_Kyrgyzstan.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Flag of Kyrgyzstan" height="50%" width="50%"></img></div>
 
     <div
       style={{position:'absolute', right:'0px', top:'100px'}}
-    ><img src={ProfilePic} height="50%" width="50%"></img></div>
+    ><img src={ProfilePic} alt="My profile pic, it is a picture of a beluga whale." height="50%" width="50%"></img></div>
     </div>
     
   )

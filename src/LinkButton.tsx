@@ -11,7 +11,7 @@ export default function ContainedButtons() {
       My Blog
       </Button>
       <Button variant="contained" href="https://on.soundcloud.com/LbAAQp1hDwGsnhCniq" color="primary">
-      Podcast Apperance
+      Podcast Appearance
       </Button>
       <Button variant="contained" href="https://www.linkedin.com/in/edward--welch" color="success">
       Check out my LinkedIn!
