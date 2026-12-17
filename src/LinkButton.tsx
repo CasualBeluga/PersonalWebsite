@@ -13,7 +13,7 @@ export default function ContainedButtons() {
       <Button variant="contained" href="https://on.soundcloud.com/LbAAQp1hDwGsnhCniq" color="primary">
       Podcast Apperance
       </Button>
-      <Button variant="contained" href="www.linkedin.com/in/edward--welch" color="success">
+      <Button variant="contained" href="https://www.linkedin.com/in/edward--welch/" color="success">
       Check out my LinkedIn!
       </Button>
     </Stack>
